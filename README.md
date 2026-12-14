@@ -1,4 +1,4 @@
-# OA for 1e FRPG, v0.2.8
+# OA for 1e FRPG, v0.2.9
 
 An optional add-on for the 1e FRPG system for Foundry VTT (system 0.48.0 or later, Foundry V14). It adds the OA rules: the OA races and classes on the character sheet, honor and birth, martial arts, OA proficiencies, shukenja and wu jen spells, OA weapons, armor and equipment, magic items, monsters and roll tables. Turn the module on or off in Manage Modules. Don't run it together with OA Lite (frpg1e-oa-lite): both add the same races and classes.
 
